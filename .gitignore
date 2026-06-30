@@ -1,0 +1,22 @@
+ECHO is on.
+# ==========================================
+# Altium Designer Ignore List
+# ==========================================
+
+# Loại trừ thư mục lịch sử lưu tự động (Rất nặng và sinh ra liên tục)
+History/
+__Previews/
+
+# Loại trừ thư mục nhật ký hệ thống (Cập nhật liên tục khi biên dịch mạch)
+Project Logs*/
+
+# Loại trừ thư mục chứa file xuất bản (Gerber, BOM, PDF - nên xuất riêng khi đặt mạch)
+Project Outputs*/
+
+# Loại trừ các file tạm và file sao lưu tự động của hệ thống
+*.~*
+*.Bak
+*.bkp
+*.zip
+*.PcbDoc.htm
+*.SchDoc.htm
